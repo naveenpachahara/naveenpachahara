@@ -130,21 +130,7 @@ Solved problems across **LeetCode and GeeksforGeeks**, covering core Data Struct
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=naveenpachahara&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=naveenpachahara&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenpachahara&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 🧠 Core Computer Science
 

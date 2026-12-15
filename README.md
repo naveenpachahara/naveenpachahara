@@ -1,171 +1,87 @@
-<h1 align="center">Hi 👋, I'm Naveen Kumar</h1>
+<div align="center">
 
-<h3 align="center">MERN Stack Developer | Software Developer | Problem Solver</h3>
+# Hi, I'm Naveen Kumar 👋
+
+### Full Stack Developer | MERN Stack | Software Development
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+useful+full-stack+applications;Exploring+AI-powered+developer+tools;200%2B+DSA+problems+solved;Always+learning+and+shipping+code" alt="Typing SVG" /></a>
+
+<p>
+  <a href="https://www.linkedin.com/in/naveen-kumar-7032b6350/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://github.com/naveenpachahara"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:naveenpachahara7@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Computer Science student at **HMR Institute of Technology & Management (GGSIPU)**, graduating in 2027.
+- 💻 Interested in **Software Development, Full Stack and AI-powered applications**.
+- 🧠 Solved **200+ DSA problems** across LeetCode, GeeksforGeeks and Take U Forward.
+- 🛠️ Strong foundation in core computer science fundamentals.
+- 🌱 Currently improving my problem-solving, backend and system-design skills.
+- 📍 Delhi, India | Open to software development internship opportunities.
+
+## 🧰 Tech Stack
 
 <p align="center">
-  <a href="mailto:naveenpachahara7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-naveenpachahara7%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/naveenpachahara">
-    <img src="https://img.shields.io/badge/GitHub-naveenpachahara-black?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-kumar-7032b6350/">
-    <img src="https://img.shields.io/badge/LinkedIn-Naveen%20Kumar-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,redux,nodejs,express,mongodb,mysql,redis,git,github,postman,vscode&perline=8" />
 </p>
 
----
-
-## 🚀 About Me
-
-I'm a **Computer Science & Engineering student at HMR Institute of Technology and Management (HMRITM), GGSIPU**, passionate about building scalable web applications and solving programming problems.
-
-- 🎓 B.Tech CSE — **2023–2027**
-- 📊 CGPA: **8.15 / 10**
-- 💻 MERN Stack Developer
-- 🧠 **200+ DSA Problems Solved**
-- 🏆 **Smart India Hackathon — College Level Finalist**
-- 🚀 Interested in **Software Development, Full Stack & Frontend Development**
-- 🌱 Currently improving my **DSA, Backend & System Design** skills
-- 💼 Open to **Internship & Software Development Opportunities**
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,java" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,redux,bootstrap" />
-</p>
-
-### ⚙️ Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
-</p>
-
-### ☁️ Tools & Deployment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,netlify,postman,vscode" />
-</p>
-
----
+**Also familiar with:** REST APIs, JWT Authentication, Gemini API, SQL and responsive web development.
 
 ## 🚀 Featured Projects
 
-### 🍔 QuickBite — Food Delivery Platform
-
-A responsive **Swiggy-inspired food delivery web application** built with React.
-
-**Highlights:**
-
-- ⚛️ React.js based modular architecture
-- 🧩 **18 reusable components**
-- 🛒 Redux Toolkit for centralized cart management
-- 🧭 React Router for seamless navigation
-- 🔍 Restaurant listing, menu, search & grocery modules
-- 💳 Checkout experience
-- 📱 Responsive UI
-
-**Tech:** `React.js` `Redux Toolkit` `React Router` `Parcel` `CSS`
-
-<p>
-  <a href="https://github.com/naveenpachahara/swiggy-clone">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://swiggy-clone-bgk5.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
 ### 🤖 AI-Powered Coding Interview Platform
 
-A full-stack **AI-powered coding interview platform** designed for coding assessments, submissions and AI-assisted problem solving.
+A full-stack platform for coding practice and interview preparation, with AI-assisted learning features.
 
-**Highlights:**
+- React, Node.js, Express.js and MongoDB
+- JWT authentication, Redis and role-based access
+- Coding execution integration with Judge0
+- Gemini-powered coding assistance
 
-- 🔐 JWT-based authentication
-- 👥 Role-Based Access Control
-- 🧑‍💼 Admin dashboard
-- 🔌 REST API architecture
-- 🤖 Gemini AI integration for coding assistance
-- 💻 Online coding environment
-- 🧪 Code execution using Judge0
-- 🗄️ MongoDB database
-- ⚡ Redis integration
-- 📊 Coding submission tracking
-- 📄 Problem management
-- 💬 AI-powered doubt assistance
+[GitHub Repository](https://github.com/naveenpachahara/ai-powered-coding-interview-platform) · [Live Demo](https://ai-coding-platform-ochre-iota.vercel.app/signup)
 
-**Tech:** `React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Redis` `Gemini AI` `Judge0` `REST APIs`
+### 🍔 QuickBite — Food Delivery Web App
 
-<p>
-  <a href="https://github.com/naveenpachahara/ai-powered-coding-interview-platform">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://ai-coding-platform-ochre-iota.vercel.app/signup">
-    <img src="https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+A Swiggy-inspired responsive food delivery application.
 
----
+- React component-based architecture
+- Redux Toolkit for cart state management
+- React Router for navigation
+- Restaurant listing, menus and search experience
 
-## 🏆 Achievements
+[GitHub Repository](https://github.com/naveenpachahara/swiggy-clone) · [Live Demo](https://swiggy-clone-bgk5.vercel.app/)
 
-### 🏅 Smart India Hackathon — College Level Finalist
+## 📊 GitHub Stats
 
-Selected among the top teams at the institutional round of **Smart India Hackathon**, India's national-level hackathon.
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naveenpachahara&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenpachahara&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
 
-### 🧠 200+ DSA Problems Solved
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=naveenpachahara&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
 
-Solved **200+ Data Structures & Algorithms problems** across coding platforms, covering topics such as:
+## 🐍 Contribution Activity
 
-`Arrays` `Strings` `Hashing` `Sliding Window` `Two Pointers` `Binary Search` `Linked List` `Stack` `Queue` `Trees` `Graphs` `Dynamic Programming`
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</div>
 
----
+## 🤝 Let's Connect
 
-## 🧠 Core Computer Science
+- **LinkedIn:** [Naveen Kumar](https://www.linkedin.com/in/naveen-kumar-7032b6350/)
+- **GitHub:** [@naveenpachahara](https://github.com/naveenpachahara)
+- **Email:** [naveenpachahara7@gmail.com](mailto:naveenpachahara7@gmail.com)
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- DBMS
-- Operating Systems
-- Computer Networks
-- REST API Design
-- MVC Architecture
-- Basic System Design
-- Design Patterns
-- Git & GitHub
-- Debugging & Performance Optimization
+<div align="center">
 
----
+*“Learning by building, improving by solving.”*
 
-## 🎯 Currently Working On
-
-```text
-DSA
- ↓
-MERN Stack
- ↓
-Backend Development
- ↓
-System Design
- ↓
-Real-World Projects
-
+</div>

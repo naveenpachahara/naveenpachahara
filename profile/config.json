@@ -1,0 +1,78 @@
+{
+  "name": "Naveen Pachahara",
+  "username": "naveenpachahara",
+  "role": "Full Stack Developer",
+  "tagline": "Building useful products, one commit at a time.",
+  "location": "Delhi, India",
+  "email": "naveenpachahara7@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/naveen-kumar-7032b6350/",
+  "github": "https://github.com/naveenpachahara",
+  "education": "B.Tech CSE \u00b7 HMR Institute of Technology & Management \u00b7 GGSIPU \u00b7 2023\u20132027",
+  "about": [
+    "Full-stack developer focused on React, Node.js and MongoDB.",
+    "Strong computer science fundamentals and problem-solving mindset.",
+    "Solved 200+ DSA problems across LeetCode, GeeksforGeeks and Take U Forward.",
+    "Exploring AI-powered applications and modern web technologies."
+  ],
+  "skills": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Redux Toolkit",
+    "REST APIs",
+    "JWT",
+    "SQL",
+    "C++",
+    "Redis",
+    "Git",
+    "GitHub",
+    "Gemini API"
+  ],
+  "projects": [
+    {
+      "name": "AI Coding Interview Platform",
+      "description": "AI-powered coding practice and interview preparation platform.",
+      "stack": "React \u00b7 Node.js \u00b7 MongoDB \u00b7 Gemini",
+      "repo": "https://github.com/naveenpachahara/ai-powered-coding-interview-platform",
+      "demo": "https://ai-coding-platform-ochre-iota.vercel.app/signup"
+    },
+    {
+      "name": "QuickBite",
+      "description": "Food ordering UI inspired by modern delivery platforms.",
+      "stack": "React \u00b7 Redux \u00b7 Parcel",
+      "repo": "https://github.com/naveenpachahara/swiggy-clone",
+      "demo": "https://swiggy-clone-bgk5.vercel.app/"
+    },
+    {
+      "name": "Avenx-JS contribution",
+      "description": "Open-source contribution adding VirtualList scrollToIndex support.",
+      "stack": "JavaScript \u00b7 TypeScript \u00b7 Open Source",
+      "repo": "https://github.com/naveenpachahara/avenx-js",
+      "demo": "https://github.com/naveenpachahara/avenx-js"
+    },
+    {
+      "name": "Musical Match Saga PR",
+      "description": "Accessibility-focused open-source contribution.",
+      "stack": "JavaScript \u00b7 Testing \u00b7 Accessibility",
+      "repo": "https://github.com/hannahro15/Musical-Match-Saga/pull/397",
+      "demo": "https://github.com/hannahro15/Musical-Match-Saga/pull/397"
+    }
+  ],
+  "accent": "#E1141A",
+  "light": {
+    "background": "#FBF3EC",
+    "panel": "#FFF9F4",
+    "text": "#241719",
+    "muted": "#795F60",
+    "square": "#E1141A"
+  },
+  "dark": {
+    "background": "#140A0B",
+    "panel": "#211113",
+    "text": "#FFF1EA",
+    "muted": "#C49B95",
+    "square": "#E1141A"
+  }
+}

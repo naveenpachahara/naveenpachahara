@@ -1,0 +1,41 @@
+name: Refresh GitHub profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+  push:
+    paths:
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch
+      - name: Render light and dark cards
+        run: |
+          node profile/render.mjs
+          node profile/render.mjs --dark
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git push

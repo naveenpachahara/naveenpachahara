@@ -28,8 +28,7 @@ const squares = (x,y,cols,rows,size=13,gap=5,seed=0) => {
 const rect=(x,y,w,h,rx=18)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${panel}" stroke="${red}" stroke-opacity=".3"/>`;
 const txt=(x,y,t,size=20,fill=fg,weight=400)=>`<text x="${x}" y="${y}" fill="${fill}" font-family="JetBrains Mono, monospace" font-size="${size}" font-weight="${weight}">${esc(t)}</text>`;
 const card=(title,x,y,w,h,body)=>`${rect(x,y,w,h)}${txt(x+24,y+39,title,23,red,700)}${body}`;
-const portrait = await fs.readFile(path.join(here,"assets/naveen-red-pixel-portrait.png"));
-const portraitData = `data:image/png;base64,${portrait.toString("base64")}`;
+const portraitData = "";
 
 const header = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="420" viewBox="0 0 ${W} 420">
 <defs><style>
@@ -39,7 +38,7 @@ const header = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="420
 @media(prefers-reduced-motion:reduce){.square{animation:none;opacity:1}}
 </style></defs><rect width="1280" height="420" rx="24" fill="${bg}"/>
 ${squares(18,18,28,8,11,5,1)}
-<image href="${portraitData}" x="30" y="28" width="320" height="320" preserveAspectRatio="xMidYMid slice"/>
+
 ${txt(390,105,cfg.name.toUpperCase(),48,fg,800)}
 ${txt(392,151,`${cfg.role}  |  MERN Stack  |  AI Enthusiast`,22,red,600)}
 ${txt(392,213,"Building useful products, one commit at a time.",19,fg)}
@@ -98,7 +97,7 @@ const cards = {header,about,stack,stats:statsCard,contributions:contribution,pro
 for(const [name,svg] of Object.entries(cards)){
  await fs.writeFile(path.join(out,`${name}-${isDark?"dark":"light"}.svg`),svg);
 }
-const picture=(name,alt)=>`<picture>\\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">\\n  <img alt="${alt}" src="profile/cards/${name}-light.svg" width="100%">\\n</picture>`;
+const picture=(name,alt)=>`<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">\n  <img alt="${alt}" src="profile/cards/${name}-light.svg" width="100%">\n</picture>`;
 
 const projectLinks=cfg.projects.map(p=>`- **[${p.name}](${p.repo})** — ${p.description}  \\n  ${p.stack} · [Live / details](${p.demo})`).join("\\n");
 
